@@ -1,0 +1,311 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #faf8f3;
+    color: #333;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #355e4b;
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #ffd7a8;
+}
+
+/* Home Section */
+.hero {
+    min-height: 400px;
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=1400&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e89561;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: #ca7543;
+}
+
+/* Section Headings */
+section h2 {
+    text-align: center;
+    color: #355e4b;
+    font-size: 32px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* Services Section */
+#services {
+    padding: 50px 40px;
+    overflow: hidden;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    width: 100%;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #355e4b;
+}
+
+.card p {
+    line-height: 1.6;
+    color: #666;
+}
+
+.card h4 {
+    color: #e89561;
+}
+
+/* Why Choose Us */
+.why-section {
+    background-color: #e8efe5;
+    padding: 50px 40px;
+}
+
+.why-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.why-card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.why-card:hover {
+    transform: translateY(-5px);
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+.why-card h3 {
+    color: #355e4b;
+}
+
+.why-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Pet Tips */
+#tips {
+    padding: 50px 40px;
+}
+
+.tips-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.tip {
+    background-color: #f1e5d6;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    border-left: 5px solid #e89561;
+    transition: 0.3s;
+}
+
+.tip:hover {
+    transform: translateY(-5px);
+}
+
+.tip h3 {
+    color: #355e4b;
+}
+
+.tip p {
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Booking Form */
+.booking-section {
+    background-color: #e8efe5;
+    padding: 50px 20px;
+}
+
+form {
+    max-width: 500px;
+    background-color: white;
+    padding: 30px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    background-color: #355e4b;
+    color: white;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #244634;
+}
+
+/* Footer */
+footer {
+    background-color: #355e4b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 30px;
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    #services, #tips, .why-section {
+        padding: 40px 20px;
+    }
+
+    .card, .why-card, .tip {
+        width: 100%;
+        max-width: 350px;
+    }
+}
